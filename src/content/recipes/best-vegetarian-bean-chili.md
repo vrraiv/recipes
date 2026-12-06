@@ -12,9 +12,8 @@ source:
   author: J. Kenji López-Alt
   url: https://www.seriouseats.com/best-vegetarian-bean-chile-recipe
   note: >-
-    Condensed to quantities and method. Drafted from a transcription of the
-    page (ingredient list as published, method paraphrased), not from the
-    publisher's page itself. Bhuvana's modifications applied: cooked dried
+    Condensed to quantities and method. Source quantities checked against the
+    publisher's page. Bhuvana's modifications applied: cooked dried
     kidney beans, epazote for oregano, fresh water in place of chile and bean
     liquids, shredded carrot, and a fresh cascabel.
 verified: false
@@ -28,7 +27,8 @@ Vegetarian chili built on toasted dried chiles, chickpeas, and kidney beans.
 - 3 sweet dried chiles (costeño, New Mexico, or choricero), stems and seeds removed
 - 3 rich, fruity dried chiles (ancho, mulato, negro, or pasilla), stems and seeds removed
 - 1 fresh cascabel, stem and seeds removed
-- 1 L water (1 quart), for the chiles
+- 1 L water (1 quart), to soften the chiles, then discarded
+- 1 L fresh water (1 quart), to blend the chiles
 - 2 whole chipotle chiles in adobo, plus 30 mL (2 tbsp) of the adobo sauce
 - 2 cans (398 mL / 14 oz each) chickpeas, drained
 - 1 can (796 mL / 28 oz) whole tomatoes in juice
@@ -51,20 +51,22 @@ Vegetarian chili built on toasted dried chiles, chickpeas, and kidney beans.
 1. **Toast the dried chiles** in a dry Dutch oven over medium-high heat,
    stirring often, 2 to 5 minutes, until slightly darkened and roasted-smelling.
    Do not let them smoke. Set aside.
-2. **Soften the chiles.** Simmer the toasted chiles and the chipotles in the 1 L
-   of water for `SIMMER_MIN_TK` minutes, until soft. Drain and discard the
-   water.
-3. **Blend** the softened chiles, the adobo sauce, the epazote, and fresh water
-   as needed into a smooth purée. Hold the lid down with a towel.
+2. **Soften the chiles.** Put the toasted chiles and the chipotles in a large
+   heatproof bowl or 2 L measuring cup with the 1 L of water. Cover and
+   microwave on high until gently simmering, about 5 minutes. Drain and
+   discard the water.
+3. **Blend** the softened chiles, the adobo sauce, the epazote, and the 1 L of
+   fresh water on low, rising to high, until smooth, about 1 minute. Hold the
+   lid down with a towel.
 4. **Chop the chickpeas.** Pulse the drained chickpeas in a food processor until
    roughly chopped. Discard the can liquid.
-5. **Crush the tomatoes** by hand into rough pieces. Stir them into their juice.
+5. **Crush the tomatoes** by hand into 6 mm (¼-inch) pieces. Keep their juice.
 6. **Build the base.** Heat the oil in the Dutch oven over medium-high heat. Cook
    the onion about 4 minutes without browning. Add the garlic, carrot, and cumin
-   and cook about 30 seconds, until fragrant.
-7. **Combine.** Stir in the chile purée, soy sauce, and Marmite. Add the
-   tomatoes, chickpeas, and kidney beans. If the beans poke above the surface,
-   add fresh water until just covered.
+   and cook, stirring, about 30 seconds, until fragrant.
+7. **Combine.** Stir in the chile purée, soy sauce, and Marmite and cook,
+   stirring, about 30 seconds. Add the crushed tomatoes, chopped chickpeas, and
+   kidney beans. Add fresh water until the beans are just covered.
 8. **Simmer** at a bare simmer about 1½ hours, stirring now and then, until
    thick and rich. Add fresh water if it thickens too much or sticks.
 9. **Finish.** Stir in the vodka or bourbon and season with salt. Whisk in the
