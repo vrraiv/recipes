@@ -16,7 +16,7 @@ source:
     publisher's page. Bhuvana's modifications applied: cooked dried
     kidney beans, epazote for oregano, fresh water in place of chile and bean
     liquids, shredded carrot, and a fresh cascabel.
-verified: false
+verified: true
 updated: 2026-12-05
 ---
 
@@ -37,10 +37,10 @@ Vegetarian chili built on toasted dried chiles, chickpeas, and kidney beans.
 - 3 cloves garlic, grated
 - ½ carrot, finely shredded
 - 1½ tbsp ground cumin
-- `EPAZOTE_TK` epazote, in place of the 2 tsp dried oregano
+- 2 tsp epazote, in place of the dried oregano
 - 1 tbsp soy sauce
 - 1 tsp Marmite or Vegemite
-- `KIDNEY_BEANS_TK` cooked dried dark red kidney beans, in place of 2 cans (398 mL / 14 oz each)
+- 250 mL (1 cup) dried dark red kidney beans, soaked and cooked, in place of 2 cans (398 mL / 14 oz each)
 - 30 mL (2 tbsp) vodka or bourbon
 - Kosher salt
 - 2 to 3 tbsp masa harina
