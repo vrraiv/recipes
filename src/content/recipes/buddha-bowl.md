@@ -78,10 +78,6 @@ tomato won't give four slices of each for four bowls.
 The marinade makes 875 mL (3½ cups) of tofu; a bowl batch uses 375 mL
 (1½ cups). The source gives no tofu type, pressing, or draining step.
 
-The Buddha Bowl post never says to cook the tofu. Browning it is assumed here,
-following the Ninja Rice Bowl post, where the cubes are coated and browned in
-oiled pan over medium heat. Neither post gives a time or an amount of oil.
-
 Alfalfa sprouts and crunchy peanut butter both worked in the blog author's
 version. Soy sauce can stand in for tamari.
 
