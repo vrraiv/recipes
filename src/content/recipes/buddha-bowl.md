@@ -42,6 +42,17 @@ Rice bowl with marinated tofu, hot Thai peanut sauce, sprouts, cucumber, and tom
 - 60 mL water (¼ cup)
 - 1½ tbsp oil
 
+**Crispy tofu coating**
+
+- 250 mL all-purpose flour (1 cup)
+- 125 mL wheat germ (½ cup)
+- 1 tbsp garlic powder
+- Salt and pepper
+
+**Browning**
+
+- 45 mL olive oil (3 tbsp)
+
 **Thai peanut sauce**
 
 - 5 garlic cloves, minced
@@ -57,16 +68,18 @@ Rice bowl with marinated tofu, hot Thai peanut sauce, sprouts, cucumber, and tom
 
 1. **Marinate the tofu.** Whisk the vinegar, soy sauce, water, and oil together
    in a bowl and pour over the tofu cubes. Marinate 1 hour.
-2. **Brown the tofu.** Drain the cubes. Cook in a little oil in a pan over
-   medium heat until browned on all sides.
-3. **Make the sauce.** Whisk all the sauce ingredients together in a pot until
+2. **Coat the tofu.** Mix the coating ingredients in a large bowl. Drain the
+   cubes and toss them in the coating.
+3. **Brown the tofu.** Heat the olive oil in a pan over medium heat. Add the
+   tofu and cook until browned on all sides.
+4. **Make the sauce.** Whisk all the sauce ingredients together in a pot until
    smooth. Heat gently for 10 minutes, stirring often. Keep hot.
-4. **Build each bowl.** Put 375 mL (1½ cups) cooked rice in a large bowl. Set a
+5. **Build each bowl.** Put 375 mL (1½ cups) cooked rice in a large bowl. Set a
    portion of tofu in the middle.
-5. **Sauce it.** Ladle about 175 mL (6 oz) hot sauce over the tofu and rice,
+6. **Sauce it.** Ladle about 175 mL (6 oz) hot sauce over the tofu and rice,
    covering all the tofu so it warms through.
-6. **Top.** Pile a handful of sprouts on the sauce, then cilantro on top.
-7. **Garnish.** Arrange four slices each of cucumber and tomato around the
+7. **Top.** Pile a handful of sprouts on the sauce, then cilantro on top.
+8. **Garnish.** Arrange four slices each of cucumber and tomato around the
    edge, and add a lemon wedge.
 
 ## Notes
@@ -76,7 +89,10 @@ four bowls, but the post never says so, and the single cucumber half and
 tomato won't give four slices of each for four bowls.
 
 The marinade makes 875 mL (3½ cups) of tofu; a bowl batch uses 375 mL
-(1½ cups). The source gives no tofu type, pressing, or draining step.
+(1½ cups). The coating and olive oil amounts are the source's, written for
+16 marinated cubes, so scale them to the amount of tofu you brown. The source
+gives no tofu type, pressing, or draining step, no amounts for the salt and
+pepper, and no browning time.
 
 Alfalfa sprouts and crunchy peanut butter both worked in the blog author's
 version. Soy sauce can stand in for tamari.
@@ -88,4 +104,4 @@ Adapted from
 on Simple Pleasures, a recipe by Ruth Tal and Jennifer Houston from the Fresh
 restaurant cookbook. Tofu marinade from
 [NINJA Rice Bowl from Fresh Restaurant](http://bethssimplepleasures.blogspot.com/2012/03/ninja-rice-bowl-from-fresh-restaurant.html)
-on the same blog.
+on the same blog, which also gives the coating and browning.
