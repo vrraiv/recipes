@@ -1,5 +1,6 @@
 ---
 title: Whole Wheat Apple Muffins
+sortAs: Muffins
 summary: Whole wheat muffins with chopped apple, sweetened with banana and maple syrup.
 yield: 18 muffins
 cookMinutes: 20

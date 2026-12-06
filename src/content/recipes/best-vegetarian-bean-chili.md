@@ -1,5 +1,6 @@
 ---
 title: The Best Vegetarian Bean Chili
+sortAs: Chili
 summary: Dried-chile chili with chickpeas and kidney beans, thickened with masa.
 servings: 6
 yield: about 3 quarts (3 L)

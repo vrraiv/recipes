@@ -1,41 +1,83 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 
+// Sort key: `sortAs` if set, else the title minus a leading article. Accents
+// are stripped so "Épice" files under E.
+type Recipe = CollectionEntry<'recipes'>;
+
+const sortKey = (r: Recipe) =>
+  (r.data.sortAs ?? r.data.title.replace(/^(the|a|an)\s+/i, ''))
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '');
+
 const recipes = (await getCollection('recipes', ({ data }) => !data.draft)).sort(
-  (a, b) => a.data.title.localeCompare(b.data.title)
+  (a, b) => sortKey(a).localeCompare(sortKey(b))
 );
+
+const groups = new Map<string, Recipe[]>();
+for (const recipe of recipes) {
+  const first = sortKey(recipe).charAt(0).toUpperCase();
+  const letter = /[A-Z]/.test(first) ? first : '#';
+  if (!groups.has(letter)) groups.set(letter, []);
+  groups.get(letter)!.push(recipe);
+}
+
+const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+if (groups.has('#')) alphabet.push('#');
 ---
 
 <Base title="The Recipe Box">
   <p class="lede">A collection of our recipes for easy reference.</p>
 
-  <ul class="index-list">
+  <nav class="az" id="top" aria-label="Jump to letter">
     {
-      recipes.map((recipe) => {
-        const { title, summary, servings, source, verified } = recipe.data;
-        const total =
-          (recipe.data.prepMinutes ?? 0) + (recipe.data.cookMinutes ?? 0);
-        return (
-          <li>
-            <a href={`/recipes/${recipe.id}/`}>
-              <h2>
-                {title}
-                {!verified && <span class="badge">unverified</span>}
-              </h2>
-              <p>{summary}</p>
-              <p class="meta">
-                {servings && <>Serves {servings}</>}
-                {servings && total > 0 && ' \u00b7 '}
-                {total > 0 && <>{total} min</>}
-                {source.origin !== 'own' && source.publisher && (
-                  <> {'\u00b7'} via {source.publisher}</>
-                )}
-              </p>
-            </a>
-          </li>
-        );
-      })
+      alphabet.map((letter) =>
+        groups.has(letter) ? (
+          <a href={`#letter-${letter === '#' ? 'other' : letter}`}>{letter}</a>
+        ) : (
+          <span aria-hidden="true">{letter}</span>
+        )
+      )
     }
-  </ul>
+  </nav>
+
+  {
+    [...groups].map(([letter, items]) => (
+      <section class="letter-group">
+        <div class="letter-row">
+          <h2 class="letter" id={`letter-${letter === '#' ? 'other' : letter}`}>
+            {letter}
+          </h2>
+          <a href="#top" class="to-top">A–Z ↑</a>
+        </div>
+        <ul class="index-list">
+          {items.map((recipe) => {
+            const { title, summary, servings, source, verified } = recipe.data;
+            const total =
+              (recipe.data.prepMinutes ?? 0) + (recipe.data.cookMinutes ?? 0);
+            return (
+              <li>
+                <a href={`/recipes/${recipe.id}/`}>
+                  <h3>
+                    {title}
+                    {!verified && <span class="badge">unverified</span>}
+                  </h3>
+                  <p>{summary}</p>
+                  <p class="meta">
+                    {servings && <>Serves {servings}</>}
+                    {servings && total > 0 && ' · '}
+                    {total > 0 && <>{total} min</>}
+                    {source.origin !== 'own' && source.publisher && (
+                      <> {'·'} via {source.publisher}</>
+                    )}
+                  </p>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))
+  }
 </Base>

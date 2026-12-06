@@ -1,5 +1,6 @@
 ---
 title: Soul-Soothing African Peanut Stew
+sortAs: Peanut Stew
 summary: A vegan sweet potato, chickpea, and peanut stew with tomatoes and greens.
 servings: 6
 tags: [stew, vegan, vegetarian, sweet-potato, chickpeas]

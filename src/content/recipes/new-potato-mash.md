@@ -1,5 +1,6 @@
 ---
 title: Rich Riced New Potato Mash
+sortAs: Potato Mash
 summary: A dense, buttery mash of waxy new potatoes.
 servings: 4
 prepMinutes: 15

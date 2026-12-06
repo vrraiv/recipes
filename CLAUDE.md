@@ -58,6 +58,9 @@ flipping `verified` to true.
 
 ## House style for recipe markdown
 
+- Set `sortAs` in frontmatter to the dish noun ("Chili", "Cornbread") when the
+  title leads with an adjective or flourish. The index sorts by it and ignores
+  a leading The/A/An otherwise.
 - Body sections in order: intro, `## Ingredients`, `## Method`, `## Notes`.
 - The `summary` frontmatter field and the intro are both short, plain-English
   descriptive sentence fragments — what the dish is, nothing more. No cute

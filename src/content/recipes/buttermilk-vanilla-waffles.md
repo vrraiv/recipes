@@ -1,5 +1,6 @@
 ---
 title: Buttermilk Vanilla Waffles
+sortAs: Waffles
 summary: Crisp, steam-leavened buttermilk waffles.
 servings: 2
 yield: 2–3 waffles

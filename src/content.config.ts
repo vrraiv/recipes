@@ -6,6 +6,7 @@ const recipes = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/recipes' }),
   schema: z.object({
     title: z.string(),
+    sortAs: z.string().optional(),
     summary: z.string(),
     servings: z.number().optional(),
     yield: z.string().optional(),

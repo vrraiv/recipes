@@ -1,5 +1,6 @@
 ---
 title: Paprika Oven Fries
+sortAs: Fries
 summary: Blanched, oven-roasted potato batons with garlic, paprika, and semolina.
 servings: 4
 cookMinutes: 40

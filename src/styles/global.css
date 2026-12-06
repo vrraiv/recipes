@@ -77,6 +77,66 @@ body {
   margin: 0 0 2.5rem;
 }
 
+/* A-Z jump bar: plain anchors, no script. Letters with no recipes are dimmed. */
+
+.az {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0 0 2rem;
+}
+
+.az a,
+.az span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  border-radius: 2px;
+}
+
+.az a {
+  color: var(--accent);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  text-decoration: none;
+}
+
+.az span {
+  color: var(--rule);
+}
+
+.letter-group {
+  margin-bottom: 2rem;
+  scroll-margin-top: 1rem;
+}
+
+.letter-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 0 0 0.5rem;
+}
+
+.letter {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0;
+  scroll-margin-top: 1rem;
+}
+
+.to-top {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
 .index-list {
   list-style: none;
   margin: 0;
@@ -98,15 +158,15 @@ body {
   text-decoration: none;
 }
 
-.index-list h2 {
+.index-list h3 {
   font-family: var(--serif);
   font-size: 1.35rem;
   font-weight: 600;
   margin: 0 0 0.3rem;
 }
 
-.index-list a:hover h2,
-.index-list a:focus-visible h2 {
+.index-list a:hover h3,
+.index-list a:focus-visible h3 {
   color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 3px;

@@ -1,49 +1,33 @@
 # The Recipe Box
 
-A static Astro site holding the recipes we actually cook, deployed to a
-subdomain via Cloudflare Workers static assets.
+A small static site holding the recipes we cook most, kept in one place for
+easy reference. Live at recipes.vikramrai.com.
 
-Two recipes are seeded: one written from scratch, one adapted from an outside
-source to demonstrate the attribution pattern.
+Each recipe is a markdown file in `src/content/recipes/`. The site is built
+with Astro and served from Cloudflare as plain static files.
 
-## Status: building on Astro 7
-
-The site is compiled and building clean on Astro 7 (static output) with
-Wrangler 4 for the assets-only deploy. Requires Node 22.12+.
-
-## Getting started
+## Running it
 
 ```bash
 npm install
-npm run dev          # http://localhost:4321
-npm run build        # static output to dist/
-npm run check        # type-check + content-schema diagnostics
+npm run dev      # local dev server
+npm run build    # static output to dist/
+npm run check    # type-check and validate recipe frontmatter
 ```
 
-## Project layout
-
-```
-src/
-  content.config.ts              schema every recipe is validated against
-  content/recipes/*.md           one file per recipe — this is the real content
-  layouts/Base.astro             html shell, masthead, noindex tag
-  pages/index.astro              recipe list
-  pages/recipes/[...id].astro    recipe page, renders markdown + attribution
-  styles/global.css              all styling, no framework
-astro.config.mjs                 set `site` to your real subdomain
-wrangler.jsonc                   set `name` and the custom domain route
-```
+Needs Node 22.12 or later.
 
 ## Adding a recipe
 
-Create `src/content/recipes/some-slug.md`. The filename becomes the URL. The
-frontmatter is schema-validated, so the build fails loudly on a typo rather
-than shipping a broken page.
+Add a file to `src/content/recipes/`. The filename becomes the URL. The
+frontmatter is validated at build time, so a typo or missing field fails the
+build.
 
 ```yaml
 ---
 title: Braised Short Ribs
-summary: One line describing what this is and why it's worth making.
+sortAs: Short Ribs      # optional: how it files on the A-Z index
+summary: Short description of the dish.
 servings: 4
 prepMinutes: 20
 cookMinutes: 180
@@ -54,7 +38,11 @@ updated: 2026-09-13
 ---
 ```
 
-For anything taken from elsewhere:
+The index sorts alphabetically by title, ignoring a leading "The", "A" or
+"An". Set `sortAs` when the dish is better filed under another word, such as
+"Chili" for "The Best Vegetarian Bean Chili".
+
+Recipes from elsewhere also get a source block and `verified`:
 
 ```yaml
 source:
@@ -62,52 +50,24 @@ source:
   publisher: Serious Eats
   author: Author Name
   url: https://example.com/the-recipe
-  note: Optional line about what was changed or condensed.
-verified: false        # flip to true once checked against the source
+  note: What was changed or condensed.
+verified: false        # set to true once quantities are checked against the source
 ```
 
-`origin: own` renders no attribution block. Anything else renders a credit
-line and a link at the bottom of the page. Recipes with `verified: false` show
-an "unverified" badge in the index.
+`origin: own` shows no credit line. Anything else shows a credit and a link at
+the bottom of the page, and `verified: false` adds an "unverified" badge on the
+index.
 
-The body uses `## Ingredients` and `## Method` headings, with `## Notes` last.
-The stylesheet keys off that structure — the first list after a heading gets the
-roomy, scannable ingredient treatment, and ordered lists get numbered markers.
+Body sections go in this order: `## Ingredients`, `## Method`, `## Notes`.
+The stylesheet relies on that structure.
 
-## Deploying to Cloudflare
+## Deploying
 
-The domain is set to `recipes.vikramrai.com` in both `wrangler.jsonc` (the
-custom-domain route) and `astro.config.mjs` (`site`). The zone must be active in
-the same Cloudflare account before the first deploy. Then authenticate and ship:
+Cloudflare builds and deploys on every push to `main`. `npm run deploy` builds
+and deploys by hand if needed.
 
-```bash
-npx wrangler login
-npm run deploy        # astro build && wrangler deploy
-```
+## Privacy
 
-This deploys as an assets-only Worker — no server-side code, Cloudflare serves
-`dist/` straight from the edge. Subsequent deploys are the same command.
-
-## Keeping it to the family
-
-The site is public by default once deployed, so two things are already in place:
-`noindex, nofollow` in the page head, and `rel="nofollow"` on outbound source
-links.
-
-If you want it genuinely private rather than merely unlisted, put Cloudflare
-Access in front of it: **Zero Trust → Access → Applications → Add self-hosted**,
-point it at the subdomain, and add a policy allowing your and your wife's email
-addresses. It's free at this scale and takes about five minutes. This is worth
-doing — it turns the question of republishing other people's recipes from a
-publishing question into a private-notes question.
-
-## On third-party recipes
-
-Ingredient lists and bare procedural steps aren't protected by copyright;
-headnotes, technique essays, and the author's prose are. The pattern this repo
-uses — quantities plus a method written in your own compressed words, with a
-prominent link back — stays on the right side of that line and is the norm for
-personal recipe collections. What to avoid is pasting the original write-up.
-
-Keep the `source` block filled in honestly. It costs nothing and it's the
-difference between a personal index and a scrape.
+Pages carry `noindex, nofollow` and outbound source links are `nofollow`, but
+the site itself is public. Cloudflare Access in front of the domain would make
+it private.

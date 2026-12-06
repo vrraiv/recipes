@@ -1,5 +1,6 @@
 ---
 title: The Consummate Chocolate Chip Cookie, Revisited
+sortAs: Chocolate Chip Cookie
 summary: Large chocolate chip cookies made with bittersweet chocolate disks and topped with sea salt.
 yield: 18 cookies, about 13 cm (5 inches) across
 tags: [baking, cookies, dessert, chocolate, make-ahead]

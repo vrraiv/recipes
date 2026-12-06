@@ -1,5 +1,6 @@
 ---
 title: Perfect, Forever Cornbread
+sortAs: Cornbread
 summary: Skillet cornbread with blended sweet corn, masa harina, and cubed cheddar.
 servings: 8
 prepMinutes: 15
