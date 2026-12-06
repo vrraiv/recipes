@@ -57,14 +57,16 @@ Rice bowl with marinated tofu, hot Thai peanut sauce, sprouts, cucumber, and tom
 
 1. **Marinate the tofu.** Whisk the vinegar, soy sauce, water, and oil together
    in a bowl and pour over the tofu cubes. Marinate 1 hour.
-2. **Make the sauce.** Whisk all the sauce ingredients together in a pot until
+2. **Brown the tofu.** Drain the cubes. Cook in a little oil in a pan over
+   medium heat until browned on all sides.
+3. **Make the sauce.** Whisk all the sauce ingredients together in a pot until
    smooth. Heat gently for 10 minutes, stirring often. Keep hot.
-3. **Build each bowl.** Put 375 mL (1½ cups) cooked rice in a large bowl. Set a
+4. **Build each bowl.** Put 375 mL (1½ cups) cooked rice in a large bowl. Set a
    portion of tofu in the middle.
-4. **Sauce it.** Ladle about 175 mL (6 oz) hot sauce over the tofu and rice,
+5. **Sauce it.** Ladle about 175 mL (6 oz) hot sauce over the tofu and rice,
    covering all the tofu so it warms through.
-5. **Top.** Pile a handful of sprouts on the sauce, then cilantro on top.
-6. **Garnish.** Arrange four slices each of cucumber and tomato around the
+6. **Top.** Pile a handful of sprouts on the sauce, then cilantro on top.
+7. **Garnish.** Arrange four slices each of cucumber and tomato around the
    edge, and add a lemon wedge.
 
 ## Notes
@@ -74,9 +76,11 @@ four bowls, but the post never says so, and the single cucumber half and
 tomato won't give four slices of each for four bowls.
 
 The marinade makes 875 mL (3½ cups) of tofu; a bowl batch uses 375 mL
-(1½ cups). The source gives no tofu type, pressing, or draining step, and the
-tofu isn't cooked in this recipe. In the Ninja Rice Bowl post it's coated and
-browned in a pan.
+(1½ cups). The source gives no tofu type, pressing, or draining step.
+
+The Buddha Bowl post never says to cook the tofu. Browning it is assumed here,
+following the Ninja Rice Bowl post, where the cubes are coated and browned in
+oiled pan over medium heat. Neither post gives a time or an amount of oil.
 
 Alfalfa sprouts and crunchy peanut butter both worked in the blog author's
 version. Soy sauce can stand in for tamari.
