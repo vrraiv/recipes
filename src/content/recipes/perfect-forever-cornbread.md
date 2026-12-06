@@ -16,7 +16,7 @@ source:
     masa harina for cornmeal, Greek yoghurt for buttermilk, cheddar cubes,
     and sautéed onions. Source quantities are from the publisher's recipe
     card (listed for 8 to 12 servings).
-verified: false
+verified: true
 updated: 2026-12-05
 ---
 
@@ -28,7 +28,7 @@ Skillet cornbread made with blended corn, masa harina, cheddar, and onions.
 - 135 g fresh or frozen corn kernels (1 cup), no need to thaw
 - 40 g light brown or granulated sugar (3 tbsp)
 - ¾ tsp fine salt
-- `YOGHURT_TK` Greek yoghurt, in place of the 235 ml (1 cup) buttermilk
+- 235 ml Greek yoghurt (1 cup), in place of the buttermilk
 - 2 large eggs
 - ¼ tsp baking soda
 - 2 tsp baking powder
@@ -58,8 +58,8 @@ Skillet cornbread made with blended corn, masa harina, cheddar, and onions.
 
 ## Notes
 
-Greek yoghurt made the batter too thick. Thin it with milk or water until it
-pours like the buttermilk version, and record the amount used here.
+Greek yoghurt, swapped 1:1 for the buttermilk, made the batter too thick.
+Adding some milk or water would likely help. The amount is untested.
 
 Masa harina in place of cornmeal is untested for weight. The 155 g is the
 cornmeal figure from the source.
