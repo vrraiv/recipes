@@ -1,7 +1,7 @@
 # Working in this repo
 
-A private family recipe site. Astro 7, static output, deployed to Cloudflare
-Workers static assets. No framework integrations, no CSS framework, no client
+A private family recipe site. Astro 7, static output, served from the NAS to
+the tailnet by Tailscale Serve. Not on the public internet. No framework integrations, no CSS framework, no client
 JavaScript — keep it that way unless there's a concrete reason not to.
 
 ## Build
@@ -12,14 +12,13 @@ The scaffold is compiled and building clean on Astro 7. Setup is just:
 npm install && npm run build
 ```
 
-Requires Node 22.12+ (Astro 7's floor) and Wrangler 4 for the assets-only
-config. Notes on the content-collections API (`src/content.config.ts`): it uses
+Requires Node 22.12+ (Astro 7's floor). Notes on the content-collections API (`src/content.config.ts`): it uses
 the `glob` loader, `render()` from `astro:content`, and `entry.id` (not the
 older `entry.slug`). Zod comes from `astro/zod`, not re-exported from
 `astro:content` — that re-export is deprecated as of Astro 7 and goes away in
 Astro 8. The schema is on zod v4, so use the top-level string formats
 (`z.url()`), not the deprecated chained methods (`z.string().url()`). When
-bumping Astro or Wrangler, check the current docs rather than assuming.
+bumping Astro, check the current docs rather than assuming.
 
 ## What matters here
 
@@ -74,11 +73,26 @@ flipping `verified` to true.
 - Notes cover substitutions, make-ahead, storage, and equipment workarounds.
 - Write plainly. No "simply", no "perfect", no food-blog throat-clearing.
 
-## Deploying
+## Publishing
 
-Cloudflare builds and deploys automatically on every push to `main`. Other
-branches are not deployed. There's no CI beyond that build, so a schema or build
-error surfaces as a failed deploy — run `npm run build` locally before merging.
+There is no CI. The site is served by Tailscale Serve on the Synology NAS
+(tailnet name `home`) from its `recipes` shared folder (`/volume1/recipes`,
+`\\home\recipes` from Windows), at https://home.tailad1114.ts.net. Only devices
+on the tailnet can reach it.
 
-`npm run deploy` still builds and ships by hand if a manual deploy is ever
-needed.
+`npm run deploy` is the publish: it builds, then mirrors `dist/` to
+`\\home\recipes` with robocopy. It is a true mirror (`/MIR`), so files removed
+from `dist/` are removed from the NAS too. If the build fails, nothing is
+copied and the live site is unchanged. The NAS must be on and `\\home`
+reachable from this PC.
+
+The Serve mapping lives on the NAS and persists across reboots. If it is ever
+lost, restore it over SSH on the NAS:
+
+```bash
+sudo tailscale serve --bg /volume1/recipes
+```
+
+The NAS's internal `tailscale` user needs Read-only permission on the
+`recipes` shared folder (DSM: Shared Folder > Edit > Permissions > System
+internal user); without it every URL returns 403.

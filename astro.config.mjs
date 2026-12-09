@@ -2,10 +2,11 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://recipes.vikramrai.com',
+  // Served to the tailnet only, by Tailscale Serve on the NAS ("home").
+  site: 'https://home.tailad1114.ts.net',
   output: 'static',
   build: {
-    // Emits /recipes/foo/index.html so Workers static assets serve clean URLs.
+    // Emits /recipes/foo/index.html so the static file server gives clean URLs.
     format: 'directory',
   },
 });

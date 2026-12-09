@@ -8,14 +8,13 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "deploy": "astro build && wrangler deploy"
+    "deploy": "astro build && (robocopy dist \\\\home\\recipes /MIR /XD #recycle @eaDir /NFL /NDL /NJH /NP & if errorlevel 8 (exit 1) else (exit 0))"
   },
   "dependencies": {
     "astro": "^7.3.2"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
-    "typescript": "^5.9.3",
-    "wrangler": "^4.0.0"
+    "typescript": "^5.9.3"
   }
 }

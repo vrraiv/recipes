@@ -1,10 +1,11 @@
 # The Recipe Box
 
 A small static site holding the recipes we cook most, kept in one place for
-easy reference. Live at recipes.vikramrai.com.
+easy reference. Live at https://home.tailad1114.ts.net for devices
+on our Tailscale network.
 
 Each recipe is a markdown file in `src/content/recipes/`. The site is built
-with Astro and served from Cloudflare as plain static files.
+with Astro and served from our NAS as plain static files by Tailscale Serve.
 
 ## Running it
 
@@ -61,13 +62,24 @@ index.
 Body sections go in this order: `## Ingredients`, `## Method`, `## Notes`.
 The stylesheet relies on that structure.
 
-## Deploying
+## Publishing
 
-Cloudflare builds and deploys on every push to `main`. `npm run deploy` builds
-and deploys by hand if needed.
+```bash
+npm run deploy
+```
+
+This builds the site and copies it to the `recipes` shared folder on the NAS
+(`\\home\recipes`), which Tailscale Serve hands out to the tailnet. A failed
+build copies nothing. The site is up whenever the NAS is on.
+
+The one-time setup on the NAS: create the `recipes` shared folder, give the
+system internal user `tailscale` read-only access to it, then over SSH:
+
+```bash
+sudo tailscale serve --bg /volume1/recipes
+```
 
 ## Privacy
 
-Pages carry `noindex, nofollow` and outbound source links are `nofollow`, but
-the site itself is public. Cloudflare Access in front of the domain would make
-it private.
+The site is not on the public internet. Only devices signed in to our tailnet
+can reach it; a device on the home Wi-Fi without Tailscale cannot.
